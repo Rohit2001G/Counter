@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter in js</title>
+    <style>
+        body{
+            background-color: rgb(153,133,133);
+            display: flex;
+            justify-content: center;
+        }
+        .container{
+            width: 270px;
+            max-height: 300px;
+            padding: 10px;
+            border: 5px groove gray;
+            border-radius: 15px;
+            background-color: beige;
+            margin-top: 20px;
+        }
+        #box{
+            font-size: xx-large;
+            text-align: center;
+            margin-top: 10px;
+        }
+        .btn-container{
+            display: flex;
+            justify-content: space-around;
+        }
+        button{
+            height: 40px;
+            width: 120px;
+            border-radius: 10px;
+            font-size: larger;
+            background-color: black;
+            color: white;
+            cursor: pointer;
+        }
+        .add:hover{
+            background-color: green;
+        }
+         .rev:hover{
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+    <div id="box">0</div>
+    <div class="btn-container">
+    <button onclick="add()" class="add">Add</button>
+    <button onclick="revers()" class="rev">Reverse</button>
+    </div>
+    </div>
+
+    <script>
+
+        let box=document.getElementById('box');
+        let value=0;
+
+        function add(){
+           box.innerText= value+=1;
+            if(box.innerText>0){
+             box.style.color='green';
+        }
+        }
+
+        function revers(){
+            box.innerText=value+=-1;
+            if(box.innerText<0){
+            box.style.color='red';
+        }
+        }
+
+
+    </script>
+    
+</body>
+
+</html>
